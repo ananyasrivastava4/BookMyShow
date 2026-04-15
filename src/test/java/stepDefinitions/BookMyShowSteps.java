@@ -18,7 +18,7 @@ public class BookMyShowSteps extends BaseTest {
     @Given("User launches application")
     public void user_launches_application() {
 
-       System.out.println("Application Launched");
+       System.out.println("Applications Launched");
 
     }
 
